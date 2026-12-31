@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Nafis Fuad Khan — Mechanical Engineering",
+      "hasCanvas": false,
+      "bodyTextLen": 1166,
+      "bodyTextHash": "85297fc0599eca76e38529861da30bd3469fcd6d71a77f7e8b2a37b01efb5be2",
+      "bodyTextPrefix": "Skip to content MD. NAFIS FUAD KHAN PORTFOLIO Home Professional ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Nafis Fuad Khan — Mechanical Engineering",
+      "hasCanvas": false,
+      "bodyTextLen": 1166,
+      "bodyTextHash": "85297fc0599eca76e38529861da30bd3469fcd6d71a77f7e8b2a37b01efb5be2",
+      "bodyTextPrefix": "Skip to content MD. NAFIS FUAD KHAN PORTFOLIO Home Professional ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json"
+}

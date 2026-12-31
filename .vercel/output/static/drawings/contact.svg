@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="#9aa3b0" stroke-width="1">
+
+<path d="M70 70 H1530 V930 H70 Z"/>
+<path d="M70 70 h36 M70 70 v36 M1530 70 h-36 M1530 70 v36 M70 930 h36 M70 930 v-36 M1530 930 h-36 M1530 930 v-36"/>
+<circle cx="1460" cy="180" r="46"/>
+<path d="M1414 180 H1506 M1460 134 V226" stroke-dasharray="2 4"/>
+
+</svg>

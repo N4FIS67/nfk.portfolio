@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="#9aa3b0" stroke-width="1">
+
+<path d="M40 40 H1560 V960 H40 Z" stroke="#d5cfc3"/>
+<path d="M40 80 H1560 M40 920 H1560"/>
+<g stroke="#9aa3b0">
+  <path d="M980 760 H1520 V920 H980 Z"/>
+  <path d="M980 812 H1520 M980 864 H1520 M1180 760 V920"/>
+</g>
+
+</svg>

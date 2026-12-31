@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Nafis Fuad Khan — Mechanical Engineering",
+      "hasCanvas": false,
+      "bodyTextLen": 1134,
+      "bodyTextHash": "e78aeaef6c54916647811fe4530f6c40b0fb41ccf716773409aa4b3d741c513d",
+      "bodyTextPrefix": "Skip to content NFK Home Experience Training Projects Design Edu",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Nafis Fuad Khan — Mechanical Engineering",
+      "hasCanvas": false,
+      "bodyTextLen": 1134,
+      "bodyTextHash": "e78aeaef6c54916647811fe4530f6c40b0fb41ccf716773409aa4b3d741c513d",
+      "bodyTextPrefix": "Skip to content NFK Home Experience Training Projects Design Edu",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
